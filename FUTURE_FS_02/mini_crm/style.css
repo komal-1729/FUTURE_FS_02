@@ -1,0 +1,154 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+body{
+background-color: #688fe3;
+}
+.dark{
+background:#121212;
+color:white;
+}
+
+/* LOGIN */
+.login{
+width:300px;
+margin:150px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+.login input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+.login button{
+width:100%;
+padding:10px;
+background:#2563eb;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111827;
+color:white;
+padding:15px;
+}
+header button{
+color: black;
+margin-left:10px;
+padding:6px 10px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* STATS */
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:20px;
+}
+.card{
+background:rgb(214, 217, 220);
+padding:20px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* CONTROLS */
+.controls{
+display:flex;
+gap:20px;
+padding:20px;
+}
+.controls input, select{
+padding:10px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+/* FORM */
+.form{
+padding:20px;
+}
+form{
+display:grid;
+gap:10px;
+}
+form input, textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+form button{
+padding:10px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* TABLE */
+table{
+width:100%;
+border-collapse:collapse;
+margin:20px;
+background:white;
+}
+th,td{
+padding:12px;
+border-bottom:1px solid #eee;
+text-align:center;
+}
+th{
+background:#111827;
+color:white;
+}
+button{
+padding:5px 8px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+color:white;
+}
+.contact{
+background:#f59e0b;
+}
+.convert{
+background:#16a34a;
+}
+.delete{
+background:#ef4444;
+}
+.hidden{
+display:none;
+}
+
+
+.lead{
+    color: rgb(214, 217, 220);
+}
+.add_lead{
+    background-color: rgb(214, 217, 220);
+}
+#leadTable{
+    background-color: rgb(214, 217, 220);
+}

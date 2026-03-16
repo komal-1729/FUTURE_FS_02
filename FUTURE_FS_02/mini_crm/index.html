@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="loginPage" class="login">
+    <h2>CRM Admin Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p>Demo: admin / 1234</p>
+</div>
+
+<div id="dashboard" class="hidden">
+    <header>
+        <h1>CRM Dashboard</h1>
+        <div class="box">
+        <button onclick="toggleDark()">Dark Mode</button>
+        <button onclick="exportCSV()">Export CSV</button>
+        <button onclick="logout()">Logout</button>
+        </div>
+
+    </header>
+
+    <section class="stats">
+        <div class="card">
+        <h3>Total</h3>
+        <p id="total"></p>
+        </div>
+
+        <div class="card">
+        <h3>New</h3>
+        <p id="new"></p>
+        </div>
+
+        <div class="card">
+        <h3>Contacted</h3>
+        <p id="contacted"></p>
+        </div>
+
+        <div class="card">
+        <h3>Converted</h3>
+        <p id="converted"></p>
+        </div>
+    </section>
+
+    <section class="controls">
+        <input id="search" placeholder="Search leads">
+
+        <select id="filter">
+        <option>All</option>
+        <option>New</option>
+        <option>Contacted</option>
+        <option>Converted</option>
+        </select>
+    </section>
+
+    <section class="form">
+        <h2 class="lead">Add Lead</h2>
+
+        <form id="leadForm">
+        <input id="name" placeholder="Client Name" required>
+        <input id="email" placeholder="Email" required>
+        <input id="phone" placeholder="Phone" required>
+
+        <textarea id="note" placeholder="Follow up notes"></textarea>
+
+        <button class="add_lead">Add Lead</button>
+        </form>
+    </section>
+
+    <section>
+        <table>
+            <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Status</th>
+                <th>Notes</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+        <tbody id="leadTable"></tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
